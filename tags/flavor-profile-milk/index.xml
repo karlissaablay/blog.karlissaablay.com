@@ -1,20 +1,2 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>flavor profile - milk on | Blog</title>
-    <link>https://blog.karlissaablay.com/tags/flavor-profile-milk/</link>
-    <description>Recent content in flavor profile - milk on | Blog</description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>en-us</language>
-    <lastBuildDate>Wed, 27 Jan 2021 11:46:47 -0700</lastBuildDate><atom:link href="https://blog.karlissaablay.com/tags/flavor-profile-milk/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Premium Jin Xuan Milk Oolong Tai Hua Gao Shan Oolong Tea (Flavored).</title>
-      <link>https://blog.karlissaablay.com/posts/tasting_jan2021_milkoolong/</link>
-      <pubDate>Wed, 27 Jan 2021 11:46:47 -0700</pubDate>
-      
-      <guid>https://blog.karlissaablay.com/posts/tasting_jan2021_milkoolong/</guid>
-      <description>A flavored oolong with a strong taste of milk. vendor: yunnan sourcing</description>
-    </item>
-    
-  </channel>
-</rss>
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>flavor profile - milk · tea, musings, and things</title><link>https://blog.karlissaablay.com/tags/flavor-profile-milk/</link><description>Karlissa Ablay's tea blog</description><language>en-us</language><atom:link href="https://blog.karlissaablay.com/tags/flavor-profile-milk/index.xml" rel="self" type="application/rss+xml"/><item><title>Premium Jin Xuan Milk Oolong Tai Hua Gao Shan Oolong Tea (Flavored).</title><link>https://blog.karlissaablay.com/posts/tasting_jan2021_milkoolong/</link><guid>https://blog.karlissaablay.com/posts/tasting_jan2021_milkoolong/</guid><pubDate>Wed, 27 Jan 2021 00:00:00 +0000</pubDate><description>A flavored oolong with a strong taste of milk.</description></item></channel></rss>

@@ -1,20 +1,2 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>flavor profile - vegetal on | Blog</title>
-    <link>https://blog.karlissaablay.com/tags/flavor-profile-vegetal/</link>
-    <description>Recent content in flavor profile - vegetal on | Blog</description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>en-us</language>
-    <lastBuildDate>Tue, 16 Feb 2021 16:20:34 -0700</lastBuildDate><atom:link href="https://blog.karlissaablay.com/tags/flavor-profile-vegetal/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Yunnan &#34;Zhu Ye Qing&#34; Green Tea</title>
-      <link>https://blog.karlissaablay.com/posts/tasting_feb2021_zhuyeqinggreen/</link>
-      <pubDate>Tue, 16 Feb 2021 16:20:34 -0700</pubDate>
-      
-      <guid>https://blog.karlissaablay.com/posts/tasting_feb2021_zhuyeqinggreen/</guid>
-      <description>A light green tea with umami-like vegetal notes. vendor: yunnan sourcing</description>
-    </item>
-    
-  </channel>
-</rss>
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>flavor profile - vegetal · tea, musings, and things</title><link>https://blog.karlissaablay.com/tags/flavor-profile-vegetal/</link><description>Karlissa Ablay's tea blog</description><language>en-us</language><atom:link href="https://blog.karlissaablay.com/tags/flavor-profile-vegetal/index.xml" rel="self" type="application/rss+xml"/><item><title>Yunnan &quot;Zhu Ye Qing&quot; Green Tea</title><link>https://blog.karlissaablay.com/posts/tasting_feb2021_zhuyeqinggreen/</link><guid>https://blog.karlissaablay.com/posts/tasting_feb2021_zhuyeqinggreen/</guid><pubDate>Tue, 16 Feb 2021 00:00:00 +0000</pubDate><description>A light green tea with umami-like vegetal notes.</description></item></channel></rss>

@@ -1,20 +1,2 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>flavor profile - floral on | Blog</title>
-    <link>https://blog.karlissaablay.com/tags/flavor-profile-floral/</link>
-    <description>Recent content in flavor profile - floral on | Blog</description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>en-us</language>
-    <lastBuildDate>Wed, 20 Jan 2021 14:45:09 -0700</lastBuildDate><atom:link href="https://blog.karlissaablay.com/tags/flavor-profile-floral/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Wild Tree Purple &#34;Sweet Ya Bao&#34; White Tea.</title>
-      <link>https://blog.karlissaablay.com/posts/tasting_jan2021_sweetyabao/</link>
-      <pubDate>Wed, 20 Jan 2021 14:45:09 -0700</pubDate>
-      
-      <guid>https://blog.karlissaablay.com/posts/tasting_jan2021_sweetyabao/</guid>
-      <description>A unique white tea with a bright and floral taste! vendor: yunnan sourcing</description>
-    </item>
-    
-  </channel>
-</rss>
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>flavor profile - floral · tea, musings, and things</title><link>https://blog.karlissaablay.com/tags/flavor-profile-floral/</link><description>Karlissa Ablay's tea blog</description><language>en-us</language><atom:link href="https://blog.karlissaablay.com/tags/flavor-profile-floral/index.xml" rel="self" type="application/rss+xml"/><item><title>Wild Tree Purple &quot;Sweet Ya Bao&quot; White Tea.</title><link>https://blog.karlissaablay.com/posts/tasting_jan2021_sweetyabao/</link><guid>https://blog.karlissaablay.com/posts/tasting_jan2021_sweetyabao/</guid><pubDate>Wed, 20 Jan 2021 00:00:00 +0000</pubDate><description>A unique white tea with a bright and floral taste!</description></item></channel></rss>

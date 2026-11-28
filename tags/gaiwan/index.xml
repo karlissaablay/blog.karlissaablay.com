@@ -1,20 +1,2 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>gaiwan on | Blog</title>
-    <link>https://blog.karlissaablay.com/tags/gaiwan/</link>
-    <description>Recent content in gaiwan on | Blog</description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>en-us</language>
-    <lastBuildDate>Tue, 12 Jan 2021 17:29:36 -0700</lastBuildDate><atom:link href="https://blog.karlissaablay.com/tags/gaiwan/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Starter Gaiwan Set.</title>
-      <link>https://blog.karlissaablay.com/posts/teaware_jan2021_gaiwan/</link>
-      <pubDate>Tue, 12 Jan 2021 17:29:36 -0700</pubDate>
-      
-      <guid>https://blog.karlissaablay.com/posts/teaware_jan2021_gaiwan/</guid>
-      <description>A starter gaiwan set perfect for a couple! country of origin: china</description>
-    </item>
-    
-  </channel>
-</rss>
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>gaiwan · tea, musings, and things</title><link>https://blog.karlissaablay.com/tags/gaiwan/</link><description>Karlissa Ablay's tea blog</description><language>en-us</language><atom:link href="https://blog.karlissaablay.com/tags/gaiwan/index.xml" rel="self" type="application/rss+xml"/><item><title>Starter Gaiwan Set.</title><link>https://blog.karlissaablay.com/posts/teaware_jan2021_gaiwan/</link><guid>https://blog.karlissaablay.com/posts/teaware_jan2021_gaiwan/</guid><pubDate>Tue, 12 Jan 2021 00:00:00 +0000</pubDate><description>A starter gaiwan set perfect for a couple!</description></item></channel></rss>
