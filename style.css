@@ -19,8 +19,6 @@ main{max-width:1120px;margin:0 auto;padding:0 20px 40px}
 .hero{position:relative;padding:40px 0 26px;overflow:hidden}
 .hero h1{font:400 clamp(40px,7vw,68px)/1.02 Vollkorn,serif;margin:0;max-width:12ch}
 .hero p{max-width:46ch;color:var(--mute);font:italic 400 19px/1.5 Vollkorn,serif;margin:14px 0 0}
-.hero .sprig{position:absolute;right:-30px;top:-10px;width:min(420px,48%);opacity:.9;pointer-events:none}
-@media (prefers-color-scheme:dark){.hero .sprig{opacity:.55}}
 .chips,.tagcloud{display:flex;gap:7px;flex-wrap:wrap;margin:6px 0 22px}
 .chip{display:inline-flex;align-items:center;gap:7px;font:600 13px "Open Sans",sans-serif;text-decoration:none;padding:6px 13px;border-radius:99px;background:color-mix(in srgb,var(--c) 14%,var(--card));color:color-mix(in srgb,var(--c) 78%,var(--ink));border:1px solid color-mix(in srgb,var(--c) 28%,transparent);transition:transform .15s,background .15s}
 .chip:hover,.chip:focus-visible{transform:translateY(-1px);background:color-mix(in srgb,var(--c) 24%,var(--card))}
@@ -39,7 +37,6 @@ main{max-width:1120px;margin:0 auto;padding:0 20px 40px}
 .fl{display:flex;gap:4px;flex-wrap:wrap}
 .fl span,.flavors span:not(.lbl){font-size:11.5px;padding:2px 9px;border-radius:99px;background:color-mix(in srgb,var(--c) 14%,var(--card));color:color-mix(in srgb,var(--c) 80%,var(--ink))}
 .note-pic{height:100%;display:grid;place-items:center;padding:22px;background:radial-gradient(90% 70% at 80% 10%,color-mix(in srgb,var(--c) 16%,transparent),transparent),var(--soft)}
-.note-pic img{position:absolute;right:-20px;top:-10px;width:62%;opacity:.8}
 .note-pic q{font:italic 400 22px/1.3 Vollkorn,serif;position:relative;quotes:"\201C" "\201D"}
 .stars{display:inline-flex;gap:1px}
 .stars svg{width:18px;height:18px}.stars.sm svg{width:13px;height:13px}
@@ -54,7 +51,7 @@ main{max-width:1120px;margin:0 auto;padding:0 20px 40px}
 .row{display:grid;grid-template-columns:68px 1fr auto;gap:16px;align-items:center;padding:12px 6px;border-top:1px solid var(--line);text-decoration:none;border-radius:12px;transition:background .15s}
 .row:hover,.row:focus-visible{background:var(--soft)}
 .row img{width:68px;height:68px;object-fit:cover;border-radius:50%;border:3px solid color-mix(in srgb,var(--c) 45%,transparent)}
-.row img.sp{object-fit:contain;background:var(--soft);padding:6px}
+.row .sp{width:68px;height:68px;border-radius:50%;display:grid;place-items:center;font:400 44px/1 Vollkorn,serif;padding-top:14px;color:var(--c);background:color-mix(in srgb,var(--c) 14%,var(--card));border:3px solid color-mix(in srgb,var(--c) 45%,transparent)}
 .row b{font:400 19px/1.25 Vollkorn,serif;display:block}
 .row span{font-size:13px;color:var(--mute)}
 .row em{font:italic 15px Vollkorn,serif;color:var(--mute);white-space:nowrap}
@@ -96,22 +93,20 @@ main{max-width:1120px;margin:0 auto;padding:0 20px 40px}
 .pn a:hover,.pn a:focus-visible{transform:translateY(-2px)}
 .pn small{display:block;font:600 11px "Open Sans",sans-serif;color:var(--mute);letter-spacing:.06em;text-transform:uppercase;margin-bottom:3px}
 .pn .nw{text-align:right}
-.about .sprig-r{position:absolute;right:-60px;top:0;width:200px;opacity:.85;pointer-events:none}
 .more{margin-top:26px;font-size:15px}.more a{color:var(--wine)}
-.nf{text-align:center;padding:70px 0}.nf img{width:150px;margin:0 auto 10px}
+.nf{text-align:center;padding:70px 0}
 footer{max-width:1120px;margin:0 auto;padding:26px 20px 40px;border-top:1px solid var(--line);font-size:13px;color:var(--mute);text-align:center}
 footer p{margin:4px 0}footer a{color:var(--mute)}footer a:hover{color:var(--ink)}
 a:focus-visible{outline:2px solid var(--pink);outline-offset:2px}
 @media (max-width:640px){
  .top{padding:16px 16px 6px}.top nav{margin-left:0;width:100%}.top nav a{padding:5px 10px}
  main{padding:0 16px 32px}
- .hero{padding:22px 0 14px}.hero .sprig{width:52%;right:-40px;opacity:.6}
+ .hero{padding:22px 0 14px}
  .cards{grid-template-columns:1fr 1fr;gap:10px}
  .card h3{font-size:16px}.card .tx{padding:10px 11px 12px}.card .tx p{display:none}
  .note-pic{padding:40px 12px 12px}.note-pic q{font-size:17px}
- .row{grid-template-columns:52px 1fr;gap:12px}.row img{width:52px;height:52px}.row em{display:none}
+ .row{grid-template-columns:52px 1fr;gap:12px}.row img,.row .sp{width:52px;height:52px}.row em{display:none}
  .gauge{grid-template-columns:1fr;gap:14px}.temp{margin:0 auto}
  .pn{grid-template-columns:1fr}.pn .nw{text-align:left}
- .about .sprig-r{display:none}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
